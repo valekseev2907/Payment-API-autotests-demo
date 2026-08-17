@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://example.com/schemas/sign-cg-response.schema.json",
+  "title": "SignCgResponse",
+  "type": "object",
+  "required": ["issuerScript"],
+  "properties": {
+    "issuerScript": {
+      "type": "string",
+      "description": "Скрипт эмитента, сформированный для карты"
+    }
+  },
+  "additionalProperties": false
+}

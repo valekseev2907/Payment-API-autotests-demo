@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://example.com/schemas/arqc-verify-response.schema.json",
+  "title": "ArqcVerifyResponse",
+  "type": "object",
+  "required": ["arpc"],
+  "properties": {
+    "arpc": {
+      "type": "string",
+      "description": "ARPC"
+    }
+  },
+  "additionalProperties": false
+}

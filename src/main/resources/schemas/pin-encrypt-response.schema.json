@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://example.com/schemas/pin-encrypt-response.schema.json",
+  "title": "PinEncryptResponse",
+  "type": "object",
+  "required": ["encryptedPin"],
+  "properties": {
+    "encryptedPin": {
+      "type": "string",
+      "description": "Зашифрованный PIN-код"
+    }
+  },
+  "additionalProperties": false
+}
